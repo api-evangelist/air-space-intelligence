@@ -1,21 +1,74 @@
 aid: air-space-intelligence
 name: Air Space Intelligence
-description: Air Space Intelligence is a company surfaced as a portfolio company of a16z and added to
-  the API Evangelist network as a stub for enrichment. This profile is a lead awaiting the enrichment
-  pipeline.
+description: >-
+  Air Space Intelligence builds AI software for mission-critical aviation and
+  defense operations. Its Prescience platform fuses live operational data,
+  domain models, prediction, and optimization to give airlines, air-traffic
+  managers, energy operators, and defense customers predictive situational
+  awareness and decision support for complex, time-sensitive logistics. Product
+  areas span airline operations, air traffic management, energy, global
+  logistics, and defense (space, air mobility, land, and sea lift). The company
+  was surfaced as an a16z portfolio company and added to the API Evangelist
+  network. As of this enrichment pass it publishes an enterprise marketing and
+  hiring surface only — no public API, developer portal, SDKs, or machine
+  discovery surface were found.
 url: https://raw.githubusercontent.com/api-evangelist/air-space-intelligence/refs/heads/main/apis.yml
 x-type: company
 x-source: a16z-portfolio
 x-tier: stub
 x-tier-reason: portfolio-lead
+accessModel:
+  pricing: unknown
+  onboarding: unknown
+  trial: false
+  try_now: false
+  public: false
+  label: Unknown
+  confidence: low
+  source: []
+  generated: '2026-07-22'
+  method: derived
 specificationVersion: '0.20'
 created: '2026-07-17'
 modified: '2026-07-17'
+image: https://www.airspace-intelligence.com/
 tags:
 - Company
+- Aviation
+- Aerospace
+- Artificial Intelligence
+- Defense
+- Air Traffic Management
+- Optimization
+- Logistics
+- Situational Awareness
 apis: []
+common:
+- type: DomainSecurity
+  url: security/air-space-intelligence-domain-security.yml
+- type: Website
+  url: https://www.airspace-intelligence.com/
+- type: About
+  url: https://www.airspace-intelligence.com/company
+- type: Blog
+  url: https://www.airspace-intelligence.com/newsroom
+- type: Careers
+  url: https://www.airspace-intelligence.com/careers
+- type: Contact
+  url: https://www.airspace-intelligence.com/contact
+- type: TermsOfService
+  url: https://www.airspace-intelligence.com/terms-of-service
+- type: PrivacyPolicy
+  url: https://www.airspace-intelligence.com/privacy-policy
+- type: LinkedIn
+  url: https://www.linkedin.com/company/airspace-intelligence
 maintainers:
 - FN: Kin Lane
   email: kin@apievangelist.com
 - FN: APIs.json
   email: info@apis.io
+x-enrichment:
+  date: '2026-07-19'
+  status: backfilled
+  pass: local-v1
+  note: backfilled from .gitignore signal + verified work evidence
